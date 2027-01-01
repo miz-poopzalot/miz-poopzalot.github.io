@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="15" fill="#8FD6B8"/>
+  <!-- bun and hair -->
+  <circle cx="45" cy="12.5" r="9.5" fill="#3B2620"/>
+  <path d="M7 37C5 19 17 9.5 32 9.5S59 19 57 37c-.6 6-3 11-6 14H13c-3-3-5.4-8-6-14Z" fill="#3B2620"/>
+  <path d="M37.5 18c2 1.5 4.5 2 7 1.5" fill="none" stroke="#6B4A3F" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- face -->
+  <path d="M11 37c0-7 4-11 10-13 6-2 9-4 12-7 3 5 8 7 13 9 5 2 7 6 7 11 0 13-9 22-21 22S11 50 11 37Z" fill="#FFCFA8"/>
+  <circle cx="15.5" cy="46" r="3.6" fill="#F79A85"/>
+  <circle cx="48.5" cy="46" r="3.6" fill="#F79A85"/>
+  <!-- glasses -->
+  <g fill="#FFF3E4" stroke="#7A3E1D" stroke-width="3">
+    <circle cx="21.5" cy="36" r="8"/>
+    <circle cx="42.5" cy="36" r="8"/>
+  </g>
+  <path d="M29.5 35.5q2.5-2 5 0" fill="none" stroke="#7A3E1D" stroke-width="3"/>
+  <circle cx="22.5" cy="36.5" r="4.2" fill="#2A1A15"/>
+  <circle cx="41.5" cy="36.5" r="4.2" fill="#2A1A15"/>
+  <g fill="#fff"><circle cx="24" cy="34.8" r="1.4"/><circle cx="43" cy="34.8" r="1.4"/></g>
+  <!-- smile -->
+  <path d="M23.5 47.5h17c0 5.5-3.5 8.5-8.5 8.5s-8.5-3-8.5-8.5Z" fill="#9C2F2F"/>
+  <path d="M25 47.5h14v1.200c0 1-.8 1.8-1.8 1.8H26.8c-1 0-1.8-.8-1.8-1.8Z" fill="#fff"/>
+</svg>
